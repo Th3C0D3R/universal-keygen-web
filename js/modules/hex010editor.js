@@ -1,6 +1,6 @@
 export const metadata = {
   id: "010editor",
-  name: "010 Editor Keygen [16.0.4-17.0.1]",
+  name: "010 Editor Keygen [16.0.4-17.0.2]",
   fields: [
     {
       name: "name",
